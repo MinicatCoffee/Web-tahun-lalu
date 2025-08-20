@@ -1,0 +1,118 @@
+body {
+    background-image: url(Galaxy.jpeg);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header {
+    color: rgb(124, 2, 255);
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+header nav ul li{
+    display: inline;
+    margin-right: 15px;
+}
+
+header nav ul li a{
+    color:whitesmoke;
+    text-decoration:none;
+    font-weight: bold;
+}
+
+footer{
+    color: rgb(170, 146, 199);
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+footer ul li{
+  display: inline;
+  margin-right: 15px;
+}
+
+footer ul li a{
+    color:rgb(255, 255, 255);
+    text-decoration:none;
+    font-weight: lighter;
+}
+
+#Home {
+    color: darkturquoise;
+}
+
+#Others {
+    color: mediumvioletred;
+}
+
+p {
+    color: aliceblue;
+}
+
+.eye {
+    color: darkturquoise;
+}
+
+.sky {
+    color: lightblue;
+}
+
+.mercury {
+ color:  rgb(219, 205, 205);
+}
+
+.venus{
+    color: rgb(232, 156, 128);
+}
+
+.earth{
+    color: skyblue;
+}
+
+.mars{
+    color: rgb(228, 126, 126, 0.755);
+}
+
+.jupiter{
+    color:rgb(236, 197, 131)  
+}
+
+.saturn{
+    color: bisque;
+}
+
+.uranus{
+    color: rgb(139, 247, 247);
+}
+
+.neptune{
+    color: blue;
+}
+
+img {
+    width: 50%;
+}
+
+.sun {
+    color: goldenrod;
+}
+
+.sunexp {
+    color: rgb(248, 247, 155);
+}
+
+.comet {
+    color: rgb(160, 196, 244);
+}
+
+.cometexp{
+    color: rgb(192, 220, 244);
+}
+
+.moon{
+    color: rgb(143, 163, 183);
+}
+.moonexp{
+    color: rgb(212, 229, 245);
+}
